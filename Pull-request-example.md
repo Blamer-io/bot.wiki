@@ -1,0 +1,1 @@
+[This is](https://github.com/Blamer-io/bot/pull/87) an example of pull request
